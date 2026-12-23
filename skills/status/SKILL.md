@@ -6,7 +6,7 @@ description: |
   Batch", "was ist bisher passiert", "batch status {plugin}", (2)
   `/skill-rollout:status {plugin}`, (3) checking on a long batch mid-run without
   waiting for its completion notification.
-model: claude-sonnet-5
+model: inherit
 user-invocable: true
 argument-hint: "{plugin}"
 ---
