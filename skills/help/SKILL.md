@@ -4,7 +4,7 @@ description: |
   Show the available skill-rollout skills and how to use them. Use when: (1) User
   says "skill-rollout help", "welche skill-rollout Skills gibt es", "was kann das
   Plugin", (2) `/skill-rollout:help`.
-model: claude-haiku-4-5-20251001
+model: inherit
 user-invocable: true
 ---
 

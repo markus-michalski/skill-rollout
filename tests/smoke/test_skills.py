@@ -12,13 +12,9 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 SKILLS_DIR = ROOT / "skills"
 
-# Current Claude model ids (see plugin knowledge). Skills may omit `model`.
-VALID_MODELS = {
-    "claude-opus-4-8",
-    "claude-sonnet-5",
-    "claude-haiku-4-5-20251001",
-    "claude-fable-5",
-}
+# Aliases only: a fixed ID such as claude-sonnet-5 keeps a skill on an old model.
+# Skills may omit `model`.
+VALID_MODELS = {"inherit", "opus", "sonnet", "haiku", "fable"}
 
 REQUIRED_FIELDS = {"name", "description"}
 

@@ -5,7 +5,7 @@ description: |
   ~/.skill-rollout/config.yaml. Use when: (1) User says "skill-rollout configure",
   "konfigurieren", "Pfad anpassen", (2) resolve_config reports configExists=false
   and the default doesn't match this machine.
-model: claude-sonnet-5
+model: sonnet
 user-invocable: true
 ---
 

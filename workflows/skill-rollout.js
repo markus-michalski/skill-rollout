@@ -1093,7 +1093,8 @@ Review every changed chunk adversarially for each of these categories:
   arithmetic, an assertion that would trivially pass even with a wrong implementation.
 - **SKILL.md structural compliance**: required frontmatter fields present and non-empty, no banned
   patterns (check the plugin's own CLAUDE.md ban-list if it has one), "Use when…" description is
-  trigger-rich and specific, model ID is a valid current-release Claude model string.
+  trigger-rich and specific, \`model\` is an alias (opus, sonnet, haiku, fable), \`inherit\` or a
+  valid current-release Claude model ID, as the plugin's own tests require.
 - **Eval design quality**: assertions test actual behavior, not transcript phrases; grading is
   adversarial-realistic (never self-grading); no narration-dependent assertion that only checks
   whether the skill "explicitly noted X" in its own output.

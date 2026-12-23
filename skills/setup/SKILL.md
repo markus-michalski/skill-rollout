@@ -1,7 +1,7 @@
 ---
 name: setup
 description: "First-time setup for skill-rollout. Creates the venv, installs dependencies, copies the config template. Use when: (1) Plugin just installed, (2) MCP server not responding, (3) User says 'setup' or 'einrichten'."
-model: claude-sonnet-5
+model: sonnet
 user-invocable: true
 ---
 

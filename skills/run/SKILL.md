@@ -7,7 +7,7 @@ description: |
   the next batch is always a fresh manual invocation. Use when: (1) User says "skill rollout",
   "lass N Skills laufen", "starte einen Batch für {plugin}", "run the rollout", (2)
   `/skill-rollout:run {plugin} {count} [max_duration]`.
-model: claude-sonnet-5
+model: sonnet
 user-invocable: true
 argument-hint: "{plugin} {count} [max_duration]"
 ---
